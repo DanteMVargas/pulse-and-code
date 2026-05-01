@@ -18,7 +18,7 @@ Fase 3 (Ingeniería Backend): Estructura base escalable para futuras integracion
 Si estás clonando este repositorio en una nueva máquina (como una notebook), sigue estos pasos para levantar el entorno de desarrollo:
 
 1. Clonar el repositorio
-```bash git clone https://github.com/TuUsuario/pulse-and-code.git cd pulse-and-code ```
+```bash git clone https://github.com/DanteMVargas/pulse-and-code.git cd pulse-and-code ```
 
 2. Instalar dependencias
 Asegúrate de tener Node.js instalado y ejecuta: ```bash npm install ```
