@@ -23,7 +23,7 @@ export default function Home() {
     <div className="min-h-screen bg-[#F8F9FA] text-[#1A1A1A] font-sans overflow-x-hidden">
       
 {/* 1. NAVBAR */}
-      <nav className="w-full px-6 py-6 flex justify-between items-center max-w-7xl mx-auto">
+      <nav className="w-full px-6 py-6 flex justify-between items-center max-w-7xl mx-auto shadow-lg shadow-gray-500/20 bg-white/70 backdrop-blur-sm">
         
           {/* LOGO RESTAURADO */}
           <Link href="#hero" className="flex items-center gap-2 font-bold text-2xl tracking-tighter hover:opacity-80 transition-opacity">
@@ -57,8 +57,7 @@ export default function Home() {
           </ScrollReveal>
         </div>
         <div className="w-full md:w-1/2 relative flex justify-center">
-          <ScrollReveal direction="left" delay={0.2}>
-            <div className="absolute w-[300px] h-[300px] md:w-[500px] md:h-[500px] bg-[#EBB434] rounded-full -z-10"></div>
+          <ScrollReveal direction="left">
             <div className="relative w-[280px] md:w-[400px] h-[450px] overflow-hidden rounded-2xl shadow-2xl">
               <Image src="/image_5ca10f.jpg" alt="Team" fill className="object-cover" priority />
             </div>
@@ -115,6 +114,30 @@ export default function Home() {
                 <span className="text-[#EBB434] font-mono text-sm tracking-widest">FASE 02</span>
                 <h3 className="text-2xl font-bold mt-6 mb-4">Automatización Operativa</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">Embudos automatizados e integración de sistemas. Cuando un usuario interactúa, la tecnología gestiona la operación 24/7 en segundo plano.</p>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal direction="up" delay={0.5}>
+              <div className="border border-gray-800 bg-[#242424] p-10 rounded-3xl hover:border-gray-500 transition-colors h-full">
+                <span className="text-blue-400 font-mono text-sm tracking-widest">FASE 03</span>
+                <h3 className="text-2xl font-bold mt-6 mb-4">Ingeniería a Medida</h3>
+                <p className="text-gray-400 text-sm leading-relaxed">Desarrollo de APIs transaccionales, sincronización de inventarios locales y arquitectura de software escalable.</p>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal direction="up" delay={0.5}>
+              <div className="border border-gray-800 bg-[#242424] p-10 rounded-3xl hover:border-gray-500 transition-colors h-full">
+                <span className="text-blue-400 font-mono text-sm tracking-widest">FASE 03</span>
+                <h3 className="text-2xl font-bold mt-6 mb-4">Ingeniería a Medida</h3>
+                <p className="text-gray-400 text-sm leading-relaxed">Desarrollo de APIs transaccionales, sincronización de inventarios locales y arquitectura de software escalable.</p>
+              </div>
+            </ScrollReveal>
+
+            <ScrollReveal direction="up" delay={0.5}>
+              <div className="border border-gray-800 bg-[#242424] p-10 rounded-3xl hover:border-gray-500 transition-colors h-full">
+                <span className="text-blue-400 font-mono text-sm tracking-widest">FASE 03</span>
+                <h3 className="text-2xl font-bold mt-6 mb-4">Ingeniería a Medida</h3>
+                <p className="text-gray-400 text-sm leading-relaxed">Desarrollo de APIs transaccionales, sincronización de inventarios locales y arquitectura de software escalable.</p>
               </div>
             </ScrollReveal>
 
